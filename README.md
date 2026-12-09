@@ -454,7 +454,7 @@ graph TD
 
 ### 🔄 Latest GitHub Activity
 <!--START_SECTION:activity-->
-1. 🚀 Published release [PulseCode v0.1](https://github.com/Xenonesis/monocode/releases/tag/v0.1) in [Xenonesis/monocode](https://github.com/Xenonesis/monocode)
+1. 🚀 Published release [PulseCode v0.1.2](https://github.com/Xenonesis/monocode/releases/tag/v0.1.2) in [Xenonesis/monocode](https://github.com/Xenonesis/monocode)
 <!--END_SECTION:activity-->
 
 ### ⏰ Weekly Development Breakdown
