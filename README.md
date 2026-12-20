@@ -454,7 +454,7 @@ graph TD
 
 ### 🔄 Latest GitHub Activity
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#1482](https://github.com/hardbeat920/monocode/pull/1482) in [hardbeat920/monocode](https://github.com/hardbeat920/monocode)
+1. 🚀 Published release [PulseCode v0.2.9](https://github.com/Xenonesis/monocode/releases/tag/v0.2.9) in [Xenonesis/monocode](https://github.com/Xenonesis/monocode)
 <!--END_SECTION:activity-->
 
 ### ⏰ Weekly Development Breakdown
